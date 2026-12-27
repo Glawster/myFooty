@@ -3,8 +3,8 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "organiseMyFooty"
-version = "1.1a1"
+name = "myFooty"
+version = "1.1a2"
 description = "Export WhatsApp poll attendance reports"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.scripts]
-organiseMyFooty = "organiseMyFooty.cli:main"
+myfooty = "myFooty.cli:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
@@ -21,7 +21,7 @@ py-modules = ["attendanceConfig", "socialMediaSummary", "whatsappAttendance"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["whatsapp*", "organiseMyFooty*"]
+include = ["whatsapp*", "myFooty*"]
 
 [tool.black]
 target-version = ["py312"]

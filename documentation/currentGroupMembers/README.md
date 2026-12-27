@@ -5,10 +5,10 @@ WhatsApp group. This workflow opens group info and the members panel. It does
 not scan polls or search saved contacts by company name.
 
 ```bash
-organiseMyFooty --get-contacts --group "Example FC" --confirm
+myfooty --get-contacts --group "Example FC" --confirm
 ```
 
-`python main.py` and `python -m organiseMyFooty` accept the same arguments.
+`python main.py` and `python -m myFooty` accept the same arguments.
 Repeat `--group` for multiple groups. Omit it to use all previously saved groups;
 at least one group must be available. The old `--get-contacts COMPANY` syntax is
 no longer accepted. Omit `--confirm` to preview without opening WhatsApp or

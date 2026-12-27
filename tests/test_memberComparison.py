@@ -115,7 +115,7 @@ def testRealDatabasesProduceReportsWithoutChangingSources(tmp_path):
         comparisonRun(contacts, website, ["First", "Uncollected"], output, True)
 
 
-@pytest.mark.parametrize("moduleName", ["main", "organiseMyFooty.cli"])
+@pytest.mark.parametrize("moduleName", ["main", "myFooty.cli"])
 def testComparisonCliUsesSelectedSnapshotsAndNeverCollectsPolls(
     tmp_path, monkeypatch, moduleName
 ):

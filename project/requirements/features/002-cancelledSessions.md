@@ -79,7 +79,7 @@ report exclusion, logging and multi-source reconciliation.
 
 ## Traceability
 
-- Implementation: `main.py`, `src/organiseMyFooty/cli.py`,
+- Implementation: `main.py`, `src/myFooty/cli.py`,
   `src/attendanceConfig.py`, `src/whatsapp/pollDiscovery.py`,
   `src/whatsapp/pollRecordsBuilder.py`, `src/whatsapp/scraper.py`, and
   `src/whatsapp/store.py`

@@ -1,4 +1,4 @@
-"""Installable CLI entrypoint for organiseMyFooty."""
+"""Installable CLI entrypoint for myFooty."""
 
 from __future__ import annotations
 
@@ -19,7 +19,7 @@ from attendanceConfig import (
 )
 from organiseMyProjects.logUtils import getLogger, setApplication  # type: ignore
 
-APPLICATION_NAME = "organiseMyFooty"
+APPLICATION_NAME = "myFooty"
 setApplication(APPLICATION_NAME)
 logger = getLogger(includeConsole=False)
 
