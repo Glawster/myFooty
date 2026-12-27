@@ -1,8 +1,8 @@
-# Additional instructions for organiseMyFooty
+# Additional instructions for myFooty
 
 ## Project overview
 
-`organiseMyFooty` is a Python 3.12 command-line application which collects
+`myFooty` is a Python 3.12 command-line application which collects
 attendance responses from WhatsApp Web polls, persists attendance in SQLite,
 and generates CSV, JSON and text reports.
 
@@ -13,7 +13,7 @@ must follow `repositoryLayout.md`.
 ## Architecture
 
 - `main.py` is the standalone compatibility entry point.
-- `src/organiseMyFooty/cli.py` provides the installed `organiseMyFooty` console
+- `src/myFooty/cli.py` provides the installed `myfooty` console
   entry point declared in `pyproject.toml`.
 - `src/attendanceConfig.py` owns runtime configuration and date-window logic.
 - `src/whatsapp/` contains WhatsApp navigation, discovery, parsing, scraping,
@@ -54,7 +54,7 @@ Conda is the preferred environment manager:
 
 ```bash
 conda env create -f environment.yml
-conda activate organise-my-footy
+conda activate myfooty
 playwright install chromium
 ```
 

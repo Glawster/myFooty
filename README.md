@@ -1,4 +1,4 @@
-# organiseMyFooty
+# myFooty
 
 Python 3.12 command-line application which collects attendance responses from
 WhatsApp Web polls, persists them in SQLite, and writes CSV, JSON and text
@@ -28,13 +28,13 @@ Conda is the preferred environment manager:
 
 ```bash
 conda env create -f environment.yml
-conda activate omf
+conda activate myfooty
 playwright install chromium
 ```
 
 For a repository-local environment, use
-`conda env create -f environment.yml --prefix .conda/envs/omf`, then `conda activate "$PWD/.conda/envs/omf"`.
-The repository's `.envrc` selects this local `omf` environment.
+`conda env create -f environment.yml --prefix .conda/envs/myfooty`, then `conda activate "$PWD/.conda/envs/myfooty"`.
+The repository's `.envrc` selects this local `myfooty` environment.
 
 This project expects `organiseMyProjects.logUtils` to be available in the same
 Python environment for centralized logging.
@@ -49,8 +49,8 @@ aligned:
 
 ```bash
 python main.py --group "My Footy Group" --month 2026-03
-python -m organiseMyFooty --group "My Footy Group" --month 2026-03
-organiseMyFooty --group "My Footy Group" --month 2026-03
+python -m myFooty --group "My Footy Group" --month 2026-03
+myfooty --group "My Footy Group" --month 2026-03
 ```
 
 Omit `--confirm` for a dry-run. The browser may open and polls may be inspected,
@@ -62,7 +62,7 @@ python main.py --group "My Footy Group" --month 2026-03 --confirm
 ```
 
 Groups from successful runs accumulate in
-`~/.config/organiseMyFooty/state.json`. Run without `--group` to scan every
+`~/.config/myFooty/state.json`. Run without `--group` to scan every
 configured group. Repeat `--group` to scan a selected set:
 
 ```bash
@@ -138,13 +138,13 @@ a QR-code login screen. The collection browser is shown, not headless.
 4. Wait for chats to load; the tool continues automatically.
 
 The session is stored in
-`~/.local/share/organiseMyWhatsApp/profile`. Login is only required again if
+`~/.local/share/myWhatsApp/profile`. Login is only required again if
 that profile is removed.
 
 ## Source layout
 
 - `main.py` — standalone compatibility entry point
-- `src/organiseMyFooty/cli.py` — installed `organiseMyFooty` console entry point
+- `src/myFooty/cli.py` — installed `myfooty` console entry point
 - `src/attendanceConfig.py` — runtime configuration and date-window logic
 - `src/whatsapp/exporter.py` — collection and report orchestration
 - `src/whatsapp/scraper.py` — WhatsApp browser collection workflow

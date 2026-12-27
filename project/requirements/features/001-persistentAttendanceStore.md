@@ -279,7 +279,7 @@ uses the standard two-month horizon.
 
 - Implementation: `src/whatsapp/store.py`, `src/whatsapp/scraper.py`,
   `src/whatsapp/exporter.py`, `src/attendanceConfig.py`, `main.py`, and
-  `src/organiseMyFooty/cli.py`.
+  `src/myFooty/cli.py`.
 - Tests: `tests/test_AttendanceStore.py`, `tests/test_main_cli.py`, and
   `tests/test_WhatsappAttendance.py`.
 - Documentation: `documentation/persistentAttendanceStore/README.md` and

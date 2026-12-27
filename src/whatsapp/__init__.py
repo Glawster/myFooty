@@ -1,1 +1,1 @@
-"""organiseMyWhatsApp package."""
+"""myWhatsApp package."""

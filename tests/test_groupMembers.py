@@ -136,7 +136,7 @@ def testMemberWorkflowComposesExtractionAndPersistentSnapshot(tmp_path, monkeypa
         directory.store.close()
 
 
-@pytest.mark.parametrize("moduleName", ["main", "organiseMyFooty.cli"])
+@pytest.mark.parametrize("moduleName", ["main", "myFooty.cli"])
 def testCliRoutesOnlyToMembersWithoutPolls(tmp_path, monkeypatch, moduleName):
     import importlib
 
@@ -161,7 +161,7 @@ def testCliRoutesOnlyToMembersWithoutPolls(tmp_path, monkeypatch, moduleName):
     assert calls == [config]
 
 
-@pytest.mark.parametrize("moduleName", ["main", "organiseMyFooty.cli"])
+@pytest.mark.parametrize("moduleName", ["main", "myFooty.cli"])
 def testMemberCliRequiresGroupSelection(monkeypatch, moduleName):
     import importlib
 

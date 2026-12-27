@@ -99,7 +99,7 @@ def defaultOutputDir(
 
 
 def defaultUserDataDir() -> Path:
-    return Path.home() / ".local" / "share" / "organiseMyWhatsApp" / "profile"
+    return Path.home() / ".local" / "share" / "myWhatsApp" / "profile"
 
 
 def resolveScanCutoff(

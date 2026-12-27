@@ -3,13 +3,13 @@
 Collect complete current snapshots for the selected WhatsApp groups first:
 
 ```bash
-organiseMyFooty --get-contacts --group "Example FC" --group "Example Ladies" --confirm
+myfooty --get-contacts --group "Example FC" --group "Example Ladies" --confirm
 ```
 
 Compare those snapshots with a local copy of the website member register:
 
 ```bash
-organiseMyFooty --compare-members ~/Source/hwfcWebsite/members/data/members.sqlite \
+myfooty --compare-members ~/Source/hwfcWebsite/members/data/members.sqlite \
   --group "Example FC" --group "Example Ladies" --confirm
 ```
 
