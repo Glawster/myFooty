@@ -54,7 +54,7 @@ Conda is the preferred environment manager:
 
 ```bash
 conda env create -f environment.yml
-conda activate omf
+conda activate myfooty
 playwright install chromium
 ```
 

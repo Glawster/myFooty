@@ -28,13 +28,13 @@ Conda is the preferred environment manager:
 
 ```bash
 conda env create -f environment.yml
-conda activate omf
+conda activate myfooty
 playwright install chromium
 ```
 
 For a repository-local environment, use
-`conda env create -f environment.yml --prefix .conda/envs/omf`, then `conda activate "$PWD/.conda/envs/omf"`.
-The repository's `.envrc` selects this local `omf` environment.
+`conda env create -f environment.yml --prefix .conda/envs/myfooty`, then `conda activate "$PWD/.conda/envs/myfooty"`.
+The repository's `.envrc` selects this local `myfooty` environment.
 
 This project expects `organiseMyProjects.logUtils` to be available in the same
 Python environment for centralized logging.
